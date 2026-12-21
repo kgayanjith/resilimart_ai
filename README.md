@@ -71,7 +71,7 @@ Python 3.11 and git. On a Mac, Python 3.11 can be installed with `brew install p
 ### 2. Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/kgayanjith/resilimart_ai.git
 cd YOUR_REPO
 ```
 

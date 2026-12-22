@@ -96,11 +96,8 @@ pip install -r requirements.txt
 
 ### 5. Add the dataset
 
-The dataset and the trained models are not stored in the repository. Download `global_supply_chain_disruption_v1.csv` and place it in the `data` folder.
+The dataset and the trained models are stored in the repository and placed it in the `data` folder.
 
-```
-cp ~/Downloads/global_supply_chain_disruption_v1.csv data/
-```
 
 ### 6. Train the models
 
